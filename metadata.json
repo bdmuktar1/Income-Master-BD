@@ -1,0 +1,6 @@
+{
+  "name": "MYSHOP BD",
+  "description": "Mobile-first e-commerce user panel with Firebase integration, live products, banners, categories, cart, checkout, orders, wishlist, and account management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
